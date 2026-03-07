@@ -1,1 +1,0 @@
-These villagers have a lot of stuff, well now they're mine!
